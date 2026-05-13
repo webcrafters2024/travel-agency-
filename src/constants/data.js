@@ -165,8 +165,7 @@ export const features = [
 
 export const footerInfo = {
     company: "Webcrafters",
-    tagline:
-      "Your trusted companion for unforgettable journeys around the globe.",
+    tagline: "Your trusted companion for unforgettable journeys around the globe. We turn your travel dreams into reality.",
     phone: "18004536744",
     email: "support@travelmate.example",
     address: "123 Travel Lane, Wander City",

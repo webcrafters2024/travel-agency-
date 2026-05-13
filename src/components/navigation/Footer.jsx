@@ -5,7 +5,7 @@ import { footerInfo } from "../../constants/data";
 
 const Footer = () => {
   return (
-
+    
     <footer className="footer position-relative">
       {/* decorative background */}
       <div className="footer_bg" aria-hidden>
@@ -18,7 +18,10 @@ const Footer = () => {
             <i className="bi bi-headset h1 me-2" aria-hidden></i>
             <div className="text-20 fw-500 h5 mb-0">
               Speak to our expert at
-              <a href={`tel:${footerInfo.phone}`} className="text-accent-1 ms-1">
+              <a
+                href={`tel:${footerInfo.phone}`}
+                className="text-accent-1 ms-1"
+              >
                 {`+${footerInfo.phone}`}
               </a>
             </div>
@@ -27,10 +30,10 @@ const Footer = () => {
           <div className="col-12 col-md-auto footerSocials">
             <div className="d-flex align-items-center gap-3 flex-wrap">
               <span className="footerSocials_title me-2">Follow Us</span>
-                <i className="bi bi-facebook" aria-hidden></i>             
-                <i className="bi bi-twitter" aria-hidden></i>
-                <i className="bi bi-instagram" aria-hidden></i>
-                <i className="bi bi-linkedin" aria-hidden></i>
+              <i className="bi bi-facebook" aria-hidden></i>
+              <i className="bi bi-twitter" aria-hidden></i>
+              <i className="bi bi-instagram" aria-hidden></i>
+              <i className="bi bi-linkedin" aria-hidden></i>
             </div>
           </div>
         </div>
@@ -46,7 +49,7 @@ const Footer = () => {
             <ul className="list-unstyled mb-0">
               {footerInfo.quickLinks.map((link, idx) => (
                 <li key={idx} className="mb-2">
-                    {link}
+                  {link}
                 </li>
               ))}
             </ul>
@@ -57,7 +60,7 @@ const Footer = () => {
             <ul className="list-unstyled mb-0">
               {footerInfo.supportLinks.map((link, idx) => (
                 <li key={idx} className="mb-2">
-                    {link}
+                  {link}
                 </li>
               ))}
             </ul>
@@ -65,11 +68,17 @@ const Footer = () => {
 
           <div className="col-12 col-md-4">
             <h4 className="fw-bold mb-3">Contact</h4>
-            <p className="mb-0">
-              {footerInfo.address} <br />
+            <p className="mb-2">
+               <i className="bi bi-geo-alt-fill me-2"></i>
+              {footerInfo.address}
+            </p>
+
+            <p className="mb-2">
+              <i className="bi bi-envelope-fill me-2"></i>
               {footerInfo.email}
-              <br />
-              +{footerInfo.phone}
+            </p>
+            <p className="mb-0">
+              <i className="bi bi-telephone-fill me-2"></i>+{footerInfo.phone}
             </p>
           </div>
         </div>

@@ -27,7 +27,6 @@ const HeroSection = () => {
                   Discover breathtaking destinations, unique experiences, and
                   unforgettable adventures
                 </p>
-
                 <SearchBar />
               </div>
             </div>
