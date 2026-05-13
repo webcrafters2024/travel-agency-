@@ -1,0 +1,356 @@
+[
+  {
+    "type": "wait",
+    "delay": 3000
+  },
+
+  {
+    "type": "command",
+    "command": "editor.action.selectAll"
+  },
+  {
+    "type": "wait",
+    "delay": 600
+  },
+
+  {
+    "type": "typeText",
+    "text": ["import React, { useState } from 'react';"],
+    "delay": 135
+  },
+  {
+    "type": "wait",
+    "delay": 700
+  },
+
+  {
+    "type": "typeText",
+    "text": ["import {  InputGroup, FormControl, Button, Dropdown, Row, Col, Card } from 'react-bootstrap';"],
+    "delay": 95
+  },
+  {
+    "type": "wait",
+    "delay": 500
+  },
+
+  {
+    "type": "typeText",
+    "text": [
+      "import DatePicker from 'react-datepicker';",
+      "import 'react-datepicker/dist/react-datepicker.css';"
+    ],
+    "delay": 120
+  },
+  {
+    "type": "wait",
+    "delay": 400
+  },
+
+  {
+    "type": "typeText",
+    "text": [
+      "import \"bootstrap-icons/font/bootstrap-icons.css\";",
+      "import './SearchBar.css';",
+      ""
+    ],
+    "delay": 125
+  },
+  {
+    "type": "command",
+    "command": "workbench.action.files.save"
+  },
+  {
+    "type": "wait",
+    "delay": 1200
+  },
+
+  {
+    "type": "typeText",
+    "text": [
+      "export default function SearchBar({ onSearch }) {",
+      ""
+    ],
+    "delay": 145
+  },
+  {
+    "type": "wait",
+    "delay": 800
+  },
+
+  {
+    "type": "typeText",
+    "text": ["  const [where, setWhere] = useState('');"],
+    "delay": 140
+  },
+  {
+    "type": "wait",
+    "delay": 500
+  },
+
+  {
+    "type": "typeText",
+    "text": [
+      "  const [dateRange, setDateRange] = useState([null, null]);",
+      "  const [startDate, endDate] = dateRange;"
+    ],
+    "delay": 125
+  },
+  {
+    "type": "wait",
+    "delay": 500
+  },
+
+  {
+    "type": "typeText",
+    "text": [
+      "  const [tourType, setTourType] = useState('All tour');",
+      ""
+    ],
+    "delay": 135
+  },
+  {
+    "type": "command",
+    "command": "workbench.action.files.save"
+  },
+  {
+    "type": "wait",
+    "delay": 1000
+  },
+
+  {
+    "type": "typeText",
+    "text": ["  const handleSearch = () => {"],
+    "delay": 145
+  },
+  {
+    "type": "wait",
+    "delay": 700
+  },
+  {
+    "type": "typeText",
+    "text": [
+      "    const payload = { where, startDate, endDate, tourType };",
+      "    if (onSearch) onSearch(payload);",
+      "    else console.log('Search:', payload);",
+      "  };",
+      ""
+    ],
+    "delay": 118
+  },
+  {
+    "type": "command",
+    "command": "workbench.action.files.save"
+  },
+  {
+    "type": "wait",
+    "delay": 1000
+  },
+
+  {
+    "type": "typeText",
+    "text": [
+      "  const tourOptions = ['All tour', 'Adventure', 'Family', 'Couple', 'Budget'];",
+      ""
+    ],
+    "delay": 115
+  },
+  {
+    "type": "wait",
+    "delay": 800
+  },
+
+  {
+    "type": "typeText",
+    "text": [
+      "  return (",
+      "  ",
+      "      <Card className=\"search-card shadow-sm rounded-4\">",
+      "        <Card.Body className=\" search-box\">",
+      "      ",
+      "            "
+    ],
+    "delay": 130
+  },
+  {
+    "type": "wait",
+    "delay": 600
+  },
+
+  {
+    "type": "typeText",
+    "text": [
+      "            {/* WHERE */}",
+      "          ",
+      "            <div className='search-location '>",
+      "              <InputGroup className=\"align-items-center search-field\">",
+      "                <InputGroup.Text className=\"bg-light border-0\">",
+      "                  <i className=\"bi bi-geo-alt\"></i>",
+      "                </InputGroup.Text>",
+      "                <div className=''>",
+      "                    <span className=\"d-block text-start ms-3 fw-bold\">Where </span>",
+      "                    <FormControl"
+    ],
+    "delay": 105
+  },
+  {
+    "type": "wait",
+    "delay": 500
+  },
+  {
+    "type": "typeText",
+    "text": [
+      "                  placeholder=\" Search destinations\"",
+      "                  value={where}",
+      "                  onChange={(e) => setWhere(e.target.value)}",
+      "                  className=\"border-0\"",
+      "                />",
+      "                </div>",
+      "               ",
+      "              </InputGroup>",
+      "              </div>",
+      "         "
+    ],
+    "delay": 108
+  },
+  {
+    "type": "command",
+    "command": "workbench.action.files.save"
+  },
+  {
+    "type": "wait",
+    "delay": 1100
+  },
+
+  {
+    "type": "typeText",
+    "text": [
+      "",
+      "            {/* DATE RANGE */}",
+      "            <div className='date-range'>",
+      "              <InputGroup className=\"align-items-center search-field\">",
+      "                <InputGroup.Text className=\"bg-light border-0\">",
+      "                  <i className=\"bi bi-calendar-date\"></i>",
+      "                </InputGroup.Text>",
+      "",
+      "                <div>",
+      "                <div className=''>",
+      "                    <span className=\"d-block text-start ms-2 fw-bold\">When </span>",
+      "                  <DatePicker"
+    ],
+    "delay": 105
+  },
+  {
+    "type": "wait",
+    "delay": 500
+  },
+  {
+    "type": "typeText",
+    "text": [
+      "                    selectsRange",
+      "                    startDate={startDate}",
+      "                    endDate={endDate}",
+      "                    onChange={(update) => setDateRange(update)}",
+      "                    isClearable",
+      "                    placeholderText=\"Select dates\"",
+      "                    className=\"form-control border-0\"",
+      "                    popperPlacement=\"bottom-start\"",
+      "                    wrapperClassName=\"w-100\"",
+      "                    monthsShown={2}",
+      "                    dateFormat=\"MMM dd\"",
+      "                  />",
+      "                </div>",
+      "                </div>",
+      "              </InputGroup>",
+      "              ",
+      "            </div>"
+    ],
+    "delay": 102
+  },
+  {
+    "type": "command",
+    "command": "workbench.action.files.save"
+  },
+  {
+    "type": "wait",
+    "delay": 1100
+  },
+
+  {
+    "type": "typeText",
+    "text": [
+      "",
+      "            {/* TOUR TYPE */}",
+      "            <div className='tour-type'>",
+      "              <InputGroup className=\"align-items-center search-field\">",
+      "                <InputGroup.Text className=\"bg-light border-0\">",
+      "                  <i className=\"bi bi-flag\"></i>",
+      "                </InputGroup.Text>",
+      "",
+      "                <div className=''>",
+      "                    <span className=\"d-block text-start ms-2 fw-bold\">Tour Type </span>",
+      "                <Dropdown onSelect={(key) => setTourType(key)}>",
+      "                  <Dropdown.Toggle variant=\"light\" className=\"border-0 text-start\">",
+      "                    {tourType}",
+      "                  </Dropdown.Toggle>"
+    ],
+    "delay": 105
+  },
+  {
+    "type": "wait",
+    "delay": 500
+  },
+  {
+    "type": "typeText",
+    "text": [
+      "",
+      "                  <Dropdown.Menu>",
+      "                    {tourOptions.map((t) => (",
+      "                      <Dropdown.Item key={t} eventKey={t}>",
+      "                        {t}",
+      "                      </Dropdown.Item>",
+      "                    ))}",
+      "                  </Dropdown.Menu>",
+      "                </Dropdown>",
+      "                </div>",
+      "              </InputGroup>",
+      "          ",
+      "            </div>",
+      "",
+      "          ",
+      "",
+      "       "
+    ],
+    "delay": 105
+  },
+  {
+    "type": "command",
+    "command": "workbench.action.files.save"
+  },
+  {
+    "type": "wait",
+    "delay": 1000
+  },
+
+  {
+    "type": "typeText",
+    "text": [
+      "        </Card.Body>",
+      "          {/* SEARCH BUTTON */}",
+      "          <div className='search-button'>",
+      "              <Button className=\"search-btn rounded-3 \" onClick={handleSearch}>",
+      "                <i className=\"bi bi-search\"></i>",
+      "                <span className=\"d-none d-md-inline ms-2\">Search</span>",
+      "              </Button>",
+      "            </div>",
+      "      </Card>",
+      "",
+      "  );",
+      "}"
+    ],
+    "delay": 120
+  },
+  {
+    "type": "command",
+    "command": "workbench.action.files.save"
+  }
+]
